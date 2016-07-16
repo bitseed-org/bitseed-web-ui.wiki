@@ -13,3 +13,4 @@
       * [[1.2.1 UI Server (user www-data) Directory Structure]]
         * [[1.2.1.1 Files]]
           * [[1.3.1.1.1  docroot/css]]
+          * [[1.3.1.1.2  docroot/html]]
