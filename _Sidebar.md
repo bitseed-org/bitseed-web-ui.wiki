@@ -6,3 +6,4 @@
       * [[1.1.2 Device Status]]
       * [[1.1.3 Settings]]
       * [[1.1.4 News]]
+      * [[1.1.5 About]]
