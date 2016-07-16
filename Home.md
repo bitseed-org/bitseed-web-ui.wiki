@@ -1,1 +1,1 @@
-This wiki documents the Bitseed web application that is installed on [Bitseed full nodes](https://bitseed.org) and accessed via web browser.
+This wiki documents the Bitseed web application that is installed on [Bitseed full node servers](https://bitseed.org/shop) and accessed via web browser.
