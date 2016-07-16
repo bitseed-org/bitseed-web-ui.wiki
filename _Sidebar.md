@@ -9,3 +9,4 @@
       * [[1.1.5 About]]
       * [[1.1.6 FAQ]]
       * [[1.1.7 Power]]
+    * [[1.2 File System]]
