@@ -2,3 +2,4 @@
 * [[1.0 Introduction]]
   * [[1. Bitcoin Node Access]]
     * [[1.1 Screens]]
+      * [[1.1.1 Home]]
