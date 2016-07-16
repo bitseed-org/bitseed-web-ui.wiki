@@ -3,3 +3,4 @@
   * [[1. Bitcoin Node Access]]
     * [[1.1 Screens]]
       * [[1.1.1 Home]]
+      * [[1.1.2 Device Status]]
