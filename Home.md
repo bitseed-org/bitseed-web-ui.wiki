@@ -1,0 +1,1 @@
+This wiki documents the Bitseed web application that is installed on [Bitseed full nodes](https://bitseed.org) and accessed via web browser.
