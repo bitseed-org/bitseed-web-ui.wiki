@@ -4,3 +4,4 @@
     * [[1.1 Screens]]
       * [[1.1.1 Home]]
       * [[1.1.2 Device Status]]
+      * [[1.1.3 Settings]]
