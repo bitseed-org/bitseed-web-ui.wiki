@@ -15,3 +15,4 @@
           * [[1.3.1.1.1  docroot/css]]
           * [[1.3.1.1.2  docroot/html]]
           * [[1.3.1.1.3  docroot/php]]
+          * [[1.3.1.1.4  docroot/js]]
