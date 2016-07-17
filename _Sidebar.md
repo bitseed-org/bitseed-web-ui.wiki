@@ -17,3 +17,4 @@
           * [[1.3.1.1.3  docroot/php]]
           * [[1.3.1.1.4  docroot/js]]
           * [[1.3.1.1.5  docroot/python]]
+          * [[1.3.1.1.6  docroot/images]]
