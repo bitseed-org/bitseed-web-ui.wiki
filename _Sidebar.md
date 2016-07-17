@@ -1,6 +1,6 @@
 * [[Home]]
-* [[1.0 Introduction]]
-  * [[1. Bitcoin Node Access]]
+* [[Introduction]]
+  * [[1.0 Bitcoin Node Access]]
     * [[1.1 Screens]]
       * [[1.1.1 Home]]
       * [[1.1.2 Device Status]]
