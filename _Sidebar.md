@@ -20,4 +20,4 @@
           * [[1.2.1.1.6  docroot/images]]
       * [[1.2.2 /home/linaro (user linaro) Files]]
     * [[1.3 Bitcoin and Bitseed configuration files - UI Access]]
-      * [[1.3.1 Process Flow Bitcoin and Bitseed Configuration Writes]]
+      * [[1.3.1 Process Flow: Bitcoin and Bitseed Configuration Writes]]
